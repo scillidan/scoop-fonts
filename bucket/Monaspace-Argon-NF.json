@@ -5,7 +5,7 @@
     "license": "OFL-1.1",
     "url": "https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-nerdfonts-v1.400.zip",
     "hash": "9b7f9505d977601d8819dfdb57fa4b49bdab61132b6d1131c2e8d092066edc5a",
-    "extrac t_dir": "NerdFonts\\Monaspace Argon",
+    "extract_dir": "NerdFonts\\Monaspace Argon",
     "installer": {
         "script": [
             "$currentBuildNumber = [int] (Get-ItemProperty \"HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\").CurrentBuildNumber",
